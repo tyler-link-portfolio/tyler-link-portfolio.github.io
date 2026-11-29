@@ -1,6 +1,6 @@
 # Tyler Link – IT / Help Desk Portfolio
 
-Live site: **https://wiings3.github.io**
+Live site: **https://tyler-link-portfolio.github.io**
 
 A one-page portfolio of my projects: a client website, games with online multiplayer and database backends, automated testing with GitHub Actions, and my Windows Server / Active Directory home lab.
 
