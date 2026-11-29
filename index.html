@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tyler Link – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: proof, not claims; every project shown with real screenshots and real links
+   IDEA: a technician's work log; each repo is a job done, with what it proves for IT work
+   PICTURE: real screenshots from the games and the client website, large
+   COLOUR and TYPE: ice ground, ink, one hot pink accent; Space Grotesk + Inter
+   LAYOUT: hero with stats + playable game, featured projects alternating image/text, lab, skills, contact */
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f4f9);--card:light-dark(#ffffff,#0c3242);--line:light-dark(#b7d9e4,#1d4a5c);--muted:light-dark(#3d5c68,#a9c6d1);--pink:#ff2e7e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6vw,52px)}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:10px}
+h3{font-size:clamp(22px,2.6vw,28px)}
+p{margin:0}
+a{color:inherit;text-decoration-color:var(--pink);text-underline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{font-family:"Space Grotesk",sans-serif;font-size:20px;font-weight:500;margin:10px 0 14px}
+.lead{max-width:58ch;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(22px,3vw,30px);line-height:1.1}
+.stat span{font-size:13px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.hot{background:var(--pink);border-color:var(--pink);color:#fff}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -18px rgba(6,34,46,.45);background:#06222e}
+.stack-shots{position:relative;padding:0 0 18% 0}
+.stack-shots .back{position:absolute;right:0;bottom:0;width:62%;transform:rotate(2deg)}
+.stack-shots .front{width:88%;position:relative;z-index:1}
+.sub{color:var(--muted);max-width:70ch;margin-bottom:26px}
+.proj{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3.5vw,48px);align-items:center;padding:clamp(22px,3vw,36px) 0;border-top:1px solid var(--line)}
+.proj:nth-of-type(even) .media{order:2}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px;padding:0;list-style:none}
+.tags li{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--bg)}
+.proves{margin-top:14px;background:var(--bg);border-left:4px solid var(--pink);border-radius:0 10px 10px 0;padding:12px 16px}
+.proves b{font-family:"Space Grotesk",sans-serif}
+.proves ul{margin:6px 0 0;padding-left:18px}
+.proves li{margin:3px 0}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-weight:600}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.small{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{color:var(--muted);margin-top:8px}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3.5vw,48px);align-items:center}
+.fig{position:relative;min-height:320px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.checks{margin:14px 0 0;padding-left:20px}
+.checks li{margin:4px 0}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.contact{display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:600}
+.note{font-size:13px;color:var(--muted)}
+@media(max-width:900px){.hero,.proj,.lab{grid-template-columns:minmax(0,1fr)}.proj:nth-of-type(even) .media{order:0}}
+@media(max-width:600px){.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.duo{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Tyler Link</h1>
+      <p class="role">Help Desk / IT Support Technician</p>
+      <p class="lead">I build things on computers and keep them running: a client website I deploy through Git, online multiplayer and database-backed games, automated tests that run on every update, and my own Windows Server / Active Directory lab. I'm studying for the CompTIA A+ and previously held a U.S. government Secret clearance (2024–2026, now inactive).</p>
+      <div class="stats">
+        <div class="stat"><b>8</b><span>public projects on GitHub</span></div>
+        <div class="stat"><b>50,000+</b><span>lines of code written and maintained</span></div>
+        <div class="stat"><b>4+ yrs</b><span>customer-facing work</span></div>
+      </div>
+      <div class="btns">
+        <a class="btn hot" href="play/cursor-hell.html">Play one of my games</a>
+        <a class="btn" href="https://github.com/wiings3">My GitHub</a>
+      </div>
+    </div>
+    <div class="stack-shots">
+      <div class="shot front"><img src="img/hellfare-office.jpg" alt="Screenshot of Hellfare, a guild-management game, showing the guild ledger book interface" width="1280" height="720"></div>
+      <div class="shot back"><img src="img/tec.jpg" alt="Screenshot of the TEC Craft Construction website homepage" width="1280" height="800"></div>
+    </div>
+  </div>
+</header>
+
+<section class="band alt" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Every project here is real and linked to its source code. Under each one is what it shows about how I'd work on a help desk.</p>
+
+    <article class="proj">
+      <div class="media"><div class="shot"><img src="img/tec.jpg" alt="TEC Craft Construction website: headline 'Carpentry done with care, by someone local' beside a photo of a finished house" width="1280" height="800"></div></div>
+      <div>
+        <h3>TEC Craft Construction website</h3>
+        <ul class="tags"><li>HTML / CSS / JavaScript</li><li>Git</li><li>Netlify</li><li>Real client</li></ul>
+        <p>A real business website for TEC Craft Construction, a local carpentry company. It's mobile-friendly, has a contact form with spam protection, and every change I push to GitHub automatically redeploys the live site.</p>
+        <div class="proves"><b>What this shows</b><ul><li>Supporting a real, non-technical client and turning their needs into something that works</li><li>Version control with Git and automatic deployment</li></ul></div>
+        <div class="links"><a href="https://github.com/wiings3/TEC-Craft-Construction">View source</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="media">
+        <div class="shot"><img src="img/hellfare-market.jpg" alt="Hellfare market screen listing goods, prices and trades" width="1280" height="720"></div>
+        <div class="duo" style="margin-top:10px"><div class="shot"><img src="img/hellfare-gatepit.jpg" alt="Hellfare crew selection screen" width="1280" height="720"></div><div class="shot"><img src="img/hellfare-office.jpg" alt="Hellfare guild ledger" width="1280" height="720"></div></div>
+      </div>
+      <div>
+        <h3>Hellfare: my largest project</h3>
+        <ul class="tags"><li>Godot 4.5</li><li>GDScript</li><li>Python</li><li>GitHub Actions</li><li>~24,000 lines</li></ul>
+        <p>A guild-management and economy game where you hire mercenaries, send them on expeditions, trade at a market and craft gear. Crews keep working while the game is closed, and every trip is recorded in a ledger.</p>
+        <div class="proves"><b>What this shows</b><ul><li>15+ automated test scripts that check gameplay and every screen, run by GitHub Actions on each update, including at 1280×720</li><li>Python tools I wrote to generate maps, icons, sounds and pages</li><li>Methodical troubleshooting: reading logs and fixing what fails</li></ul></div>
+        <div class="links"><a href="https://github.com/wiings3/Hellfare">View source</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="media"><div class="shot"><img src="img/cursorhell.jpg" alt="Cursor Hell start screen: 'First Contact, Level 1' with a 45-second timer" width="1280" height="800"></div></div>
+      <div>
+        <h3>Cursor Hell: playable right here</h3>
+        <ul class="tags"><li>JavaScript</li><li>Godot 4.5</li><li>Supabase</li></ul>
+        <p>An arcade game where your mouse cursor <em>is</em> the character, dodging projectiles for 45 seconds. It runs straight in the browser with nothing to install, and there's also a full Godot version with a database-backed leaderboard.</p>
+        <div class="proves"><b>What this shows</b><ul><li>Packaging software so it just works for the user: double-click and play</li><li>Writing clear instructions and controls for first-time users</li></ul></div>
+        <div class="links"><a href="play/cursor-hell.html">Play it now</a><a href="https://github.com/wiings3/CursorHell-Game">View source</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="media">
+        <div class="shot"><img src="img/harkwood-hub.jpg" alt="Harkwood's Lantern Hearth hub: a cottage and workshop at the edge of a forest" width="1280" height="800"></div>
+        <div class="shot" style="margin-top:10px"><img src="img/harkwood-map.jpg" alt="Harkwood overworld map of forest regions" width="1280" height="800"></div>
+      </div>
+      <div>
+        <h3>Harkwood: RPG with an online marketplace</h3>
+        <ul class="tags"><li>Godot 4.5</li><li>Supabase / PostgreSQL</li><li>SQL</li></ul>
+        <p>A 2D RPG about leaving a home base, battling through regions, and crafting and upgrading gear. Players can trade items in an online marketplace backed by a real database.</p>
+        <div class="proves"><b>What this shows</b><ul><li>A database schema I wrote in SQL, with user accounts, validation rules and indexes</li><li>Save backups and recovery handling, so a crash doesn't lose anyone's progress</li><li>Fixing display scaling so the game works on common monitor sizes</li></ul></div>
+        <div class="links"><a href="https://github.com/wiings3/Harkwood">View source</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="media"><div class="card" style="background:var(--bg)"><h3 style="font-size:22px">Host or join a game</h3><p>One player hosts. Up to three friends connect by IP address, on the same computer, over the local network, or over the internet.</p><ul class="checks"><li>Same PC: join <b>127.0.0.1</b></li><li>LAN: use the host's IPv4 from <b>ipconfig</b></li><li>Allow the game through <b>Windows Firewall</b></li><li>Internet: forward <b>UDP port 27840</b> to the host</li></ul></div></div>
+      <div>
+        <h3>GladiatorFS: 4-player online multiplayer</h3>
+        <ul class="tags"><li>Godot 4.5</li><li>Networking</li><li>ENet / UDP</li></ul>
+        <p>A co-op gladiator arena game for up to four friends. I set up the networking and wrote the connection guide shown here.</p>
+        <div class="proves"><b>What this shows</b><ul><li>Real networking basics: IP addresses, localhost, LAN vs. internet, firewalls, port forwarding and NAT</li><li>Writing step-by-step instructions so other people can connect</li></ul></div>
+        <div class="links"><a href="https://github.com/wiings3/GladiatorFS">View source</a></div>
+      </div>
+    </article>
+
+    <h3 style="font-size:22px;margin:30px 0 14px">More projects</h3>
+    <div class="small">
+      <div class="card"><img src="img/lootrat-items.png" alt="Grid of pixel-art item icons from Loot Rat" style="image-rendering:pixelated;margin-bottom:12px" width="384" height="240"><h3 style="font-size:20px">Loot Rat</h3><p>A loot game with a Path of Exile–style stash, inventory, search and crafting system.</p><div class="links"><a href="https://github.com/wiings3/LootRat">View source</a></div></div>
+      <div class="card"><h3 style="font-size:20px">Space Pirate Poker Simulator</h3><p>A Texas Hold'em roguelike with poker hand evaluation, betting and bluffing AI, and a build-drafting system.</p><div class="links"><a href="https://github.com/wiings3/SPPS">View source</a></div></div>
+      <div class="card"><h3 style="font-size:20px">Jump Tech 3D platformer</h3><p>A 3D movement prototype with custom shaders, a heads-up display and sound effects.</p><div class="links"><a href="https://github.com/wiings3/jump-tech-3d-platformer">View source</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="lab">
+  <div class="wrap lab">
+    <div>
+      <h2>Windows Server &amp; Active Directory home lab</h2>
+      <p class="sub" style="margin-bottom:0">I built a practice company network in VirtualBox to do the everyday work of a help desk:</p>
+      <ul class="checks">
+        <li>Installed Windows Server and set up an Active Directory domain</li>
+        <li>Created and managed user accounts</li>
+        <li>Reset passwords and unlocked locked-out accounts</li>
+        <li>Joined a Windows client PC to the domain</li>
+        <li>Created and applied Group Policy settings</li>
+      </ul>
+    </div>
+    <div class="fig" role="img" aria-label="Diagram of the home lab: a Windows Server running Active Directory and Group Policy, joined to a Windows client PC, inside VirtualBox">
+      <svg viewBox="0 0 560 340" preserveAspectRatio="xMidYMid meet">
+        <defs><linearGradient id="srv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14506a"/><stop offset="1" stop-color="#06222e"/></linearGradient><linearGradient id="pc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5c9b"/><stop offset="1" stop-color="#d81b64"/></linearGradient></defs>
+        <rect x="18" y="14" width="524" height="312" rx="16" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="6 6"/>
+        <text x="36" y="42" font-family="Space Grotesk,sans-serif" font-size="15" fill="currentColor" fill-opacity=".7">VirtualBox</text>
+        <ellipse cx="150" cy="282" rx="78" ry="10" fill="#000" fill-opacity=".15"/>
+        <rect x="88" y="78" width="124" height="198" rx="12" fill="url(#srv)"/>
+        <g fill="#7fd3ee" fill-opacity=".55"><rect x="104" y="102" width="92" height="12" rx="3"/><rect x="104" y="124" width="92" height="12" rx="3"/><rect x="104" y="146" width="92" height="12" rx="3"/></g>
+        <circle class="pulse" cx="188" cy="252" r="6" fill="#4fd6a0"/>
+        <text x="150" y="206" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="15" fill="#e6f4f9">Windows</text>
+        <text x="150" y="226" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="15" fill="#e6f4f9">Server</text>
+        <path d="M214 178 C 280 178, 300 178, 352 178" stroke="#ff2e7e" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <circle cx="283" cy="178" r="22" fill="#ff2e7e"/><text x="283" y="183" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700" fill="#fff">join</text>
+        <ellipse cx="430" cy="282" rx="70" ry="9" fill="#000" fill-opacity=".15"/>
+        <rect x="360" y="112" width="140" height="100" rx="10" fill="url(#pc)"/>
+        <rect x="372" y="124" width="116" height="76" rx="5" fill="#fff" fill-opacity=".92"/>
+        <text x="430" y="158" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="14" fill="#06222e">Windows</text>
+        <text x="430" y="176" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="14" fill="#06222e">client PC</text>
+        <rect x="418" y="212" width="24" height="44" fill="#b3134f"/><rect x="390" y="254" width="80" height="12" rx="4" fill="#b3134f"/>
+        <text x="150" y="64" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="currentColor">Active Directory · Group Policy</text>
+        <text x="430" y="96" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="currentColor">Domain-joined workstation</text>
+        <text x="280" y="312" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="currentColor" fill-opacity=".75">Users · password resets · account unlocks</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="skills">
+  <div class="wrap">
+    <h2>What I bring to a help desk</h2>
+    <div class="small" style="margin-top:18px">
+      <div class="card"><h3 style="font-size:20px">Account support</h3><p>Password resets, account unlocks and user setup in Active Directory.</p></div>
+      <div class="card"><h3 style="font-size:20px">Troubleshooting</h3><p>PC hardware and Windows problems, plus reading logs and test output to find what broke.</p></div>
+      <div class="card"><h3 style="font-size:20px">Networking basics</h3><p>IP addressing, LAN vs. internet, firewalls and port forwarding, from setting up multiplayer.</p></div>
+      <div class="card"><h3 style="font-size:20px">Customer service</h3><p>4+ years explaining things clearly to customers and clients and resolving complaints.</p></div>
+      <div class="card"><h3 style="font-size:20px">Documentation</h3><p>Clear setup guides and READMEs, accurate data recording on government test work, and 90+ WPM typing.</p></div>
+      <div class="card"><h3 style="font-size:20px">Trust</h3><p>Previously held a U.S. government Secret clearance (2024–2026). Studying for the CompTIA A+.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot">
+  <div class="wrap">
+    <div><h3 style="font-size:24px">Let's talk</h3><p class="note" style="margin-top:6px">Open to on-site, hybrid or remote help desk and IT support roles · Dutchess County, NY</p></div>
+    <div class="contact">
+      <a href="mailto:Tylerl7719@gmail.com">Tylerl7719@gmail.com</a>
+      <a href="tel:+18455941988">845-594-1988</a>
+      <a href="https://github.com/wiings3">github.com/wiings3</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
