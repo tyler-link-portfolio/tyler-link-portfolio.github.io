@@ -74,14 +74,15 @@ img{display:block;max-width:100%;height:auto}
     <div>
       <h1>Tyler Link</h1>
       <p class="role">Help Desk / IT Support Technician</p>
-      <p class="lead">I build things on computers and keep them running: a client website I deploy through Git, online multiplayer and database-backed games, automated tests that run on every update, and my own Windows Server / Active Directory lab. I'm studying for the CompTIA A+ and previously held a U.S. government Secret clearance (2024–2026, now inactive).</p>
+      <p class="lead">I built my own Windows Server / Active Directory lab where I reset passwords, unlock accounts, join PCs to a domain and manage Group Policy. I'm studying for the CompTIA A+, previously held a U.S. government Secret clearance (2024–2026, now inactive), and have 4+ years of customer-facing work. I also build and support software: a client website I deploy through Git, plus online multiplayer and database-backed games.</p>
       <div class="stats">
         <div class="stat"><b>8</b><span>public projects on GitHub</span></div>
         <div class="stat"><b>50,000+</b><span>lines of code written and maintained</span></div>
         <div class="stat"><b>4+ yrs</b><span>customer-facing work</span></div>
       </div>
       <div class="btns">
-        <a class="btn hot" href="play/cursor-hell.html">Play one of my games</a>
+        <a class="btn hot" href="#lab">See my help desk lab</a>
+        <a class="btn" href="#projects">Projects</a>
         <a class="btn" href="https://github.com/wiings3">My GitHub</a>
       </div>
     </div>
@@ -92,77 +93,16 @@ img{display:block;max-width:100%;height:auto}
   </div>
 </header>
 
-<section class="band alt" id="projects">
+<section class="band alt" id="skills">
   <div class="wrap">
-    <h2>Projects</h2>
-    <p class="sub">Every project here is real and linked to its source code. Under each one is what it shows about how I'd work on a help desk.</p>
-
-    <article class="proj">
-      <div class="media"><div class="shot"><img src="img/tec.jpg" alt="TEC Craft Construction website: headline 'Carpentry done with care, by someone local' beside a photo of a finished house" width="1280" height="800"></div></div>
-      <div>
-        <h3>TEC Craft Construction website</h3>
-        <ul class="tags"><li>HTML / CSS / JavaScript</li><li>Git</li><li>Netlify</li><li>Real client</li></ul>
-        <p>A real business website for TEC Craft Construction, a local carpentry company. It's mobile-friendly, has a contact form with spam protection, and every change I push to GitHub automatically redeploys the live site.</p>
-        <div class="proves"><b>What this shows</b><ul><li>Supporting a real, non-technical client and turning their needs into something that works</li><li>Version control with Git and automatic deployment</li></ul></div>
-        <div class="links"><a href="https://github.com/wiings3/TEC-Craft-Construction">View source</a></div>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div class="media">
-        <div class="shot"><img src="img/hellfare-market.jpg" alt="Hellfare market screen listing goods, prices and trades" width="1280" height="720"></div>
-        <div class="duo" style="margin-top:10px"><div class="shot"><img src="img/hellfare-gatepit.jpg" alt="Hellfare crew selection screen" width="1280" height="720"></div><div class="shot"><img src="img/hellfare-office.jpg" alt="Hellfare guild ledger" width="1280" height="720"></div></div>
-      </div>
-      <div>
-        <h3>Hellfare: my largest project</h3>
-        <ul class="tags"><li>Godot 4.5</li><li>GDScript</li><li>Python</li><li>GitHub Actions</li><li>~24,000 lines</li></ul>
-        <p>A guild-management and economy game where you hire mercenaries, send them on expeditions, trade at a market and craft gear. Crews keep working while the game is closed, and every trip is recorded in a ledger.</p>
-        <div class="proves"><b>What this shows</b><ul><li>15+ automated test scripts that check gameplay and every screen, run by GitHub Actions on each update, including at 1280×720</li><li>Python tools I wrote to generate maps, icons, sounds and pages</li><li>Methodical troubleshooting: reading logs and fixing what fails</li></ul></div>
-        <div class="links"><a href="https://github.com/wiings3/Hellfare">View source</a></div>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div class="media"><div class="shot"><img src="img/cursorhell.jpg" alt="Cursor Hell start screen: 'First Contact, Level 1' with a 45-second timer" width="1280" height="800"></div></div>
-      <div>
-        <h3>Cursor Hell: playable right here</h3>
-        <ul class="tags"><li>JavaScript</li><li>Godot 4.5</li><li>Supabase</li></ul>
-        <p>An arcade game where your mouse cursor <em>is</em> the character, dodging projectiles for 45 seconds. It runs straight in the browser with nothing to install, and there's also a full Godot version with a database-backed leaderboard.</p>
-        <div class="proves"><b>What this shows</b><ul><li>Packaging software so it just works for the user: double-click and play</li><li>Writing clear instructions and controls for first-time users</li></ul></div>
-        <div class="links"><a href="play/cursor-hell.html">Play it now</a><a href="https://github.com/wiings3/CursorHell-Game">View source</a></div>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div class="media">
-        <div class="shot"><img src="img/harkwood-hub.jpg" alt="Harkwood's Lantern Hearth hub: a cottage and workshop at the edge of a forest" width="1280" height="800"></div>
-        <div class="shot" style="margin-top:10px"><img src="img/harkwood-map.jpg" alt="Harkwood overworld map of forest regions" width="1280" height="800"></div>
-      </div>
-      <div>
-        <h3>Harkwood: RPG with an online marketplace</h3>
-        <ul class="tags"><li>Godot 4.5</li><li>Supabase / PostgreSQL</li><li>SQL</li></ul>
-        <p>A 2D RPG about leaving a home base, battling through regions, and crafting and upgrading gear. Players can trade items in an online marketplace backed by a real database.</p>
-        <div class="proves"><b>What this shows</b><ul><li>A database schema I wrote in SQL, with user accounts, validation rules and indexes</li><li>Save backups and recovery handling, so a crash doesn't lose anyone's progress</li><li>Fixing display scaling so the game works on common monitor sizes</li></ul></div>
-        <div class="links"><a href="https://github.com/wiings3/Harkwood">View source</a></div>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div class="media"><div class="card" style="background:var(--bg)"><h3 style="font-size:22px">Host or join a game</h3><p>One player hosts. Up to three friends connect by IP address, on the same computer, over the local network, or over the internet.</p><ul class="checks"><li>Same PC: join <b>127.0.0.1</b></li><li>LAN: use the host's IPv4 from <b>ipconfig</b></li><li>Allow the game through <b>Windows Firewall</b></li><li>Internet: forward <b>UDP port 27840</b> to the host</li></ul></div></div>
-      <div>
-        <h3>GladiatorFS: 4-player online multiplayer</h3>
-        <ul class="tags"><li>Godot 4.5</li><li>Networking</li><li>ENet / UDP</li></ul>
-        <p>A co-op gladiator arena game for up to four friends. I set up the networking and wrote the connection guide shown here.</p>
-        <div class="proves"><b>What this shows</b><ul><li>Real networking basics: IP addresses, localhost, LAN vs. internet, firewalls, port forwarding and NAT</li><li>Writing step-by-step instructions so other people can connect</li></ul></div>
-        <div class="links"><a href="https://github.com/wiings3/GladiatorFS">View source</a></div>
-      </div>
-    </article>
-
-    <h3 style="font-size:22px;margin:30px 0 14px">More projects</h3>
-    <div class="small">
-      <div class="card"><img src="img/lootrat-items.png" alt="Grid of pixel-art item icons from Loot Rat" style="image-rendering:pixelated;margin-bottom:12px" width="384" height="240"><h3 style="font-size:20px">Loot Rat</h3><p>A loot game with a Path of Exile–style stash, inventory, search and crafting system.</p><div class="links"><a href="https://github.com/wiings3/LootRat">View source</a></div></div>
-      <div class="card"><h3 style="font-size:20px">Space Pirate Poker Simulator</h3><p>A Texas Hold'em roguelike with poker hand evaluation, betting and bluffing AI, and a build-drafting system.</p><div class="links"><a href="https://github.com/wiings3/SPPS">View source</a></div></div>
-      <div class="card"><h3 style="font-size:20px">Jump Tech 3D platformer</h3><p>A 3D movement prototype with custom shaders, a heads-up display and sound effects.</p><div class="links"><a href="https://github.com/wiings3/jump-tech-3d-platformer">View source</a></div></div>
+    <h2>What I bring to a help desk</h2>
+    <div class="small" style="margin-top:18px">
+      <div class="card"><h3 style="font-size:20px">Account support</h3><p>Password resets, account unlocks and user setup in Active Directory.</p></div>
+      <div class="card"><h3 style="font-size:20px">Troubleshooting</h3><p>PC hardware and Windows problems, plus reading logs and test output to find what broke.</p></div>
+      <div class="card"><h3 style="font-size:20px">Networking basics</h3><p>IP addressing, LAN vs. internet, firewalls and port forwarding, from setting up multiplayer.</p></div>
+      <div class="card"><h3 style="font-size:20px">Customer service</h3><p>4+ years explaining things clearly to customers and clients and resolving complaints.</p></div>
+      <div class="card"><h3 style="font-size:20px">Documentation</h3><p>Clear setup guides and READMEs, accurate data recording on government test work, and 90+ WPM typing.</p></div>
+      <div class="card"><h3 style="font-size:20px">Trust</h3><p>Previously held a U.S. government Secret clearance (2024–2026). Studying for the CompTIA A+.</p></div>
     </div>
   </div>
 </section>
@@ -207,19 +147,82 @@ img{display:block;max-width:100%;height:auto}
   </div>
 </section>
 
-<section class="band alt" id="skills">
+<section class="band alt" id="projects">
   <div class="wrap">
-    <h2>What I bring to a help desk</h2>
-    <div class="small" style="margin-top:18px">
-      <div class="card"><h3 style="font-size:20px">Account support</h3><p>Password resets, account unlocks and user setup in Active Directory.</p></div>
-      <div class="card"><h3 style="font-size:20px">Troubleshooting</h3><p>PC hardware and Windows problems, plus reading logs and test output to find what broke.</p></div>
-      <div class="card"><h3 style="font-size:20px">Networking basics</h3><p>IP addressing, LAN vs. internet, firewalls and port forwarding, from setting up multiplayer.</p></div>
-      <div class="card"><h3 style="font-size:20px">Customer service</h3><p>4+ years explaining things clearly to customers and clients and resolving complaints.</p></div>
-      <div class="card"><h3 style="font-size:20px">Documentation</h3><p>Clear setup guides and READMEs, accurate data recording on government test work, and 90+ WPM typing.</p></div>
-      <div class="card"><h3 style="font-size:20px">Trust</h3><p>Previously held a U.S. government Secret clearance (2024–2026). Studying for the CompTIA A+.</p></div>
+    <h2>Projects</h2>
+    <p class="sub">Every project here is real and linked to its source code. Under each one is what it shows about how I'd work on a help desk.</p>
+
+    <article class="proj">
+      <div class="media"><div class="card" style="background:var(--bg)"><h3 style="font-size:22px">Host or join a game</h3><p>One player hosts. Up to three friends connect by IP address, on the same computer, over the local network, or over the internet.</p><ul class="checks"><li>Same PC: join <b>127.0.0.1</b></li><li>LAN: use the host's IPv4 from <b>ipconfig</b></li><li>Allow the game through <b>Windows Firewall</b></li><li>Internet: forward <b>UDP port 27840</b> to the host</li></ul></div></div>
+      <div>
+        <h3>GladiatorFS: 4-player online multiplayer</h3>
+        <ul class="tags"><li>Godot 4.5</li><li>Networking</li><li>ENet / UDP</li></ul>
+        <p>A co-op gladiator arena game for up to four friends. I set up the networking and wrote the connection guide shown here.</p>
+        <div class="proves"><b>What this shows</b><ul><li>Real networking basics: IP addresses, localhost, LAN vs. internet, firewalls, port forwarding and NAT</li><li>Writing step-by-step instructions so other people can connect</li></ul></div>
+        <div class="links"><a href="https://github.com/wiings3/GladiatorFS">View source</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="media"><div class="shot"><img src="img/tec.jpg" alt="TEC Craft Construction website: headline 'Carpentry done with care, by someone local' beside a photo of a finished house" width="1280" height="800"></div></div>
+      <div>
+        <h3>TEC Craft Construction website</h3>
+        <ul class="tags"><li>HTML / CSS / JavaScript</li><li>Git</li><li>Netlify</li><li>Real client</li></ul>
+        <p>A real business website for TEC Craft Construction, a local carpentry company. It's mobile-friendly, has a contact form with spam protection, and every change I push to GitHub automatically redeploys the live site.</p>
+        <div class="proves"><b>What this shows</b><ul><li>Supporting a real, non-technical client and turning their needs into something that works</li><li>Version control with Git and automatic deployment</li></ul></div>
+        <div class="links"><a href="https://github.com/wiings3/TEC-Craft-Construction">View source</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="media">
+        <div class="shot"><img src="img/harkwood-hub.jpg" alt="Harkwood's Lantern Hearth hub: a cottage and workshop at the edge of a forest" width="1280" height="800"></div>
+        <div class="shot" style="margin-top:10px"><img src="img/harkwood-map.jpg" alt="Harkwood overworld map of forest regions" width="1280" height="800"></div>
+      </div>
+      <div>
+        <h3>Harkwood: RPG with an online marketplace</h3>
+        <ul class="tags"><li>Godot 4.5</li><li>Supabase / PostgreSQL</li><li>SQL</li></ul>
+        <p>A 2D RPG about leaving a home base, battling through regions, and crafting and upgrading gear. Players can trade items in an online marketplace backed by a real database.</p>
+        <div class="proves"><b>What this shows</b><ul><li>A database schema I wrote in SQL, with user accounts, validation rules and indexes</li><li>Save backups and recovery handling, so a crash doesn't lose anyone's progress</li><li>Fixing display scaling so the game works on common monitor sizes</li></ul></div>
+        <div class="links"><a href="https://github.com/wiings3/Harkwood">View source</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="media">
+        <div class="shot"><img src="img/hellfare-market.jpg" alt="Hellfare market screen listing goods, prices and trades" width="1280" height="720"></div>
+        <div class="duo" style="margin-top:10px"><div class="shot"><img src="img/hellfare-gatepit.jpg" alt="Hellfare crew selection screen" width="1280" height="720"></div><div class="shot"><img src="img/hellfare-office.jpg" alt="Hellfare guild ledger" width="1280" height="720"></div></div>
+      </div>
+      <div>
+        <h3>Hellfare: my largest project</h3>
+        <ul class="tags"><li>Godot 4.5</li><li>GDScript</li><li>Python</li><li>GitHub Actions</li><li>~24,000 lines</li></ul>
+        <p>A guild-management and economy game where you hire mercenaries, send them on expeditions, trade at a market and craft gear. Crews keep working while the game is closed, and every trip is recorded in a ledger.</p>
+        <div class="proves"><b>What this shows</b><ul><li>15+ automated test scripts that check gameplay and every screen, run by GitHub Actions on each update, including at 1280×720</li><li>Python tools I wrote to generate maps, icons, sounds and pages</li><li>Methodical troubleshooting: reading logs and fixing what fails</li></ul></div>
+        <div class="links"><a href="https://github.com/wiings3/Hellfare">View source</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="media"><div class="shot"><img src="img/cursorhell.jpg" alt="Cursor Hell start screen: 'First Contact, Level 1' with a 45-second timer" width="1280" height="800"></div></div>
+      <div>
+        <h3>Cursor Hell: playable right here</h3>
+        <ul class="tags"><li>JavaScript</li><li>Godot 4.5</li><li>Supabase</li></ul>
+        <p>An arcade game where your mouse cursor <em>is</em> the character, dodging projectiles for 45 seconds. It runs straight in the browser with nothing to install, and there's also a full Godot version with a database-backed leaderboard.</p>
+        <div class="proves"><b>What this shows</b><ul><li>Packaging software so it just works for the user: double-click and play</li><li>Writing clear instructions and controls for first-time users</li></ul></div>
+        <div class="links"><a href="play/cursor-hell.html">Play it now</a><a href="https://github.com/wiings3/CursorHell-Game">View source</a></div>
+      </div>
+    </article>
+
+    <h3 style="font-size:22px;margin:30px 0 14px">More projects</h3>
+    <div class="small">
+      <div class="card"><img src="img/lootrat-items.png" alt="Grid of pixel-art item icons from Loot Rat" style="image-rendering:pixelated;margin-bottom:12px" width="384" height="240"><h3 style="font-size:20px">Loot Rat</h3><p>A loot game with a Path of Exile–style stash, inventory, search and crafting system.</p><div class="links"><a href="https://github.com/wiings3/LootRat">View source</a></div></div>
+      <div class="card"><h3 style="font-size:20px">Space Pirate Poker Simulator</h3><p>A Texas Hold'em roguelike with poker hand evaluation, betting and bluffing AI, and a build-drafting system.</p><div class="links"><a href="https://github.com/wiings3/SPPS">View source</a></div></div>
+      <div class="card"><h3 style="font-size:20px">Jump Tech 3D platformer</h3><p>A 3D movement prototype with custom shaders, a heads-up display and sound effects.</p><div class="links"><a href="https://github.com/wiings3/jump-tech-3d-platformer">View source</a></div></div>
     </div>
   </div>
 </section>
+
+
 
 <footer class="band foot">
   <div class="wrap">
